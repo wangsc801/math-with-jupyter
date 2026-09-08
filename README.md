@@ -14,6 +14,7 @@ To run the notebooks in this project, you will need:
   - NumPy: `pip install numpy`
   - SymPy: `pip install sympy`
   - Matplotlib: `pip install matplotlib`
+  - Jupyter Widgets: `pip install ipywidgets`
   - (Optional) Other libraries may be required depending on the specific notebook; check individual notebooks for details.
 
 ## Usage
